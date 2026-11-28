@@ -8,7 +8,7 @@
   "description": "منصة متكاملة للمنح الدراسية والمسابقات العلمية والمستشار الأكاديمي الذكي",
   "icons": [
     {
-      "src": "./assets/app-icon.png",
+      "src": "./app-icon.png",
       "sizes": "512x512",
       "type": "image/png"
     }
