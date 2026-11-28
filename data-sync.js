@@ -89,7 +89,6 @@
         }
       });
 
-      // نسخ أي بيانات موجودة في localStorage إلى IndexedDB
       for (let i = 0; i < localStorage.length; i++) {
         const k = localStorage.key(i);
         if (isTrackedKey(k)) {
@@ -103,31 +102,45 @@
     } catch (e) {}
   }
 
+  // الوصول الآمن لقواعد البيانات سواء عُرّفت بـ const أو على window
+  function getTargetDatabases() {
+    const scholList = (typeof scholarshipsDB !== 'undefined' && Array.isArray(scholarshipsDB))
+      ? scholarshipsDB
+      : (Array.isArray(window.scholarshipsDB) ? window.scholarshipsDB : null);
+
+    const compList = (typeof competitionsDB !== 'undefined' && Array.isArray(competitionsDB))
+      ? competitionsDB
+      : (Array.isArray(window.competitionsDB) ? window.competitionsDB : null);
+
+    return { scholList, compList };
+  }
+
   // 3. دمج المنح والمسابقات الجديدة في التطبيق وتحديث الواجهة
   function mergeUpdatesIntoApp(data, announce) {
     if (!data || typeof data !== 'object') return;
     let addedCount = 0;
+    const { scholList, compList } = getTargetDatabases();
 
-    if (Array.isArray(data.scholarships) && Array.isArray(window.scholarshipsDB)) {
+    if (Array.isArray(data.scholarships) && scholList) {
       data.scholarships.forEach(item => {
-        const idx = window.scholarshipsDB.findIndex(x => x.id === item.id);
+        const idx = scholList.findIndex(x => x.id === item.id);
         if (idx === -1) {
-          window.scholarshipsDB.unshift(item);
+          scholList.unshift(item);
           addedCount++;
         } else {
-          window.scholarshipsDB[idx] = { ...window.scholarshipsDB[idx], ...item };
+          scholList[idx] = { ...scholList[idx], ...item };
         }
       });
     }
 
-    if (Array.isArray(data.competitions) && Array.isArray(window.competitionsDB)) {
+    if (Array.isArray(data.competitions) && compList) {
       data.competitions.forEach(item => {
-        const idx = window.competitionsDB.findIndex(x => x.id === item.id);
+        const idx = compList.findIndex(x => x.id === item.id);
         if (idx === -1) {
-          window.competitionsDB.unshift(item);
+          compList.unshift(item);
           addedCount++;
         } else {
-          window.competitionsDB[idx] = { ...window.competitionsDB[idx], ...item };
+          compList[idx] = { ...compList[idx], ...item };
         }
       });
     }
