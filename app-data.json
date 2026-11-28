@@ -1,0 +1,93 @@
+{
+  "version": "1.0.1",
+  "lastUpdated": "2026-11-20",
+  "announcement": {
+    "ar": "تم تحديث قاعدة بيانات المنح والمسابقات بأحدث المواعيد المعتمدة.",
+    "en": "Scholarships & competitions database updated with the latest official deadlines."
+  },
+  "scholarships": [
+    {
+      "id": "sch_mit_think_2026",
+      "type": "scholarship",
+      "isStem": true,
+      "stages": [
+        "sec",
+        "stem"
+      ],
+      "interests": [
+        "engineering",
+        "cs_ai",
+        "physics_math",
+        "biomed"
+      ],
+      "countryAr": "🇺🇸 الولايات المتحدة (معهد MIT)",
+      "countryEn": "🇺🇸 USA (MIT THINK)",
+      "fundingAr": "تمويل بحثي 1,000$ + إرشاد أكاديمي من MIT",
+      "fundingEn": "$1,000 Research Funding + MIT Mentorship",
+      "deadlineAr": "يناير سنوياً",
+      "deadlineEn": "January Annually",
+      "bestTimeAr": "تقديم مقترح البحث العلمي قبل 1 يناير.",
+      "bestTimeEn": "Submit research proposal before January 1.",
+      "titleAr": "برنامج MIT THINK للباحثين الشباب",
+      "titleEn": "MIT THINK Scholars Program",
+      "shortAr": "برنامج من معهد ماساتشوستس للتكنولوجيا لدعم مشاريع طلاب المرحلة الثانوية المبتكرة.",
+      "shortEn": "MIT program funding and mentoring innovative high school science & engineering projects.",
+      "detailsAr": "يدعم البرنامج طلاب المرحلة الثانوية الذين لديهم أفكار بحثية قابلة للتنفيذ عبر تمويل مالي وإشراف مباشر من طلاب وباحثي MIT.",
+      "detailsEn": "Supports high school students with feasible research proposals through funding and direct mentorship from MIT researchers.",
+      "refName": "MIT THINK Official Portal",
+      "applyUrl": "https://think.mit.edu",
+      "tasksAr": [
+        "كتابة مقترح البحث العلمي (Research Proposal) باللغة الإنجليزية",
+        "تحديد الميزانية التقديرية للأدوات المطلوبة",
+        "رفع الملفات على بوابة MIT THINK قبل الموعد النهائي"
+      ],
+      "tasksEn": [
+        "Write scientific Research Proposal in English",
+        "Prepare itemized budget for required materials",
+        "Submit application on MIT THINK portal before deadline"
+      ]
+    }
+  ],
+  "competitions": [
+    {
+      "id": "comp_wro_2026",
+      "type": "competition",
+      "isStem": false,
+      "stages": [
+        "prep",
+        "sec",
+        "stem"
+      ],
+      "interests": [
+        "engineering",
+        "cs_ai"
+      ],
+      "countryAr": "🇪🇬 تصفيات مصر ➔ 🌍 النهائيات العالمية",
+      "countryEn": "🇪🇬 Egypt Qualifiers ➔ 🌍 World Finals",
+      "fundingAr": "تمثيل مصر دولياً + جوائز الابتكار",
+      "fundingEn": "Represent Egypt Globally + Innovation Awards",
+      "deadlineAr": "مارس - يونيو سنوياً",
+      "deadlineEn": "March - June Annually",
+      "bestTimeAr": "تكوين فريق من 2-3 طلاب والتسجيل في الربيع.",
+      "bestTimeEn": "Form a team of 2-3 students and register in Spring.",
+      "titleAr": "أولمبياد الروبوت العالمي (World Robot Olympiad - WRO)",
+      "titleEn": "World Robot Olympiad (WRO)",
+      "shortAr": "مسابقة دولية لتصميم وبرمجة الروبوتات الذكية لحل مشكلات البيئة والمجتمع.",
+      "shortEn": "Global competition for designing and programming smart robots to solve real-world challenges.",
+      "detailsAr": "تتيح المسابقة للطلاب من المرحلة الإعدادية والثانوية التنافس في فئات الروبوتات الذاتية والمبتكرين المستقبليين.",
+      "detailsEn": "Enables Prep and Secondary students to compete in RoboMission and Future Innovators categories.",
+      "refName": "WRO Official Association",
+      "applyUrl": "https://wro-association.org",
+      "tasksAr": [
+        "اختيار الفئة المناسبة (RoboMission أو Future Innovators)",
+        "بناء الروبوت وبرمجته واختباره على مهام الموسم",
+        "التسجيل في التصفيات المحلية المؤهلة للنهائيات"
+      ],
+      "tasksEn": [
+        "Select competition category (RoboMission or Future Innovators)",
+        "Build, program, and test robot on seasonal tasks",
+        "Register for national qualifiers"
+      ]
+    }
+  ]
+}

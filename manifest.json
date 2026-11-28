@@ -1,0 +1,16 @@
+{
+  "name": "Smart Student Advisor - مرشد الطالب الذكي",
+  "short_name": "Student Advisor",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#101D36",
+  "theme_color": "#101D36",
+  "description": "منصة متكاملة للمنح الدراسية والمسابقات العلمية والمستشار الأكاديمي الذكي",
+  "icons": [
+    {
+      "src": "./assets/app-icon.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}
